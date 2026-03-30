@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card</title>
+    <style>
+        .container {
+            position: absolute;
+            width: 50%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            transform: translate(100%);
+            background-color: #3AB397;
+            transition: transform 0.5s ease-it-out, border-radius 0.5s ease-in-out;
+            overflow: hidden;
+            border-radius: 50% 0 0 50%;
+        }
+        .welcome {
+            text-align: center;
+            color: white;
+            justify-items: center;
+            justify-content: center;
+            
+        }
+        .rg {
+            display: flex;
+            justify-content: center;
+            border-radius: 8px;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="welcome">
+            <h1>Welcome to our hotel</h1>
+            <p>Thank you for your attention  and join with us</p>
+            <form class="rg">
+                <button>Register</button>
+            </form>
+        </div>
+    </div>
+    <div>
+        <div class="header"><h1>Join with us</h1></div>
+
+        <div><p>use this form to join with us </p></div>
+        <div>
+            <form >
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"> <br> <br>
+                <label for="password">Password:</label> 
+                <input type="password" id="password" name="password">  <br> <br>
+                <a href="">create new account</a> <br> <br>
+                <button>LOGIN</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
